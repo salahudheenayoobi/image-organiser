@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+
+PDPA/
+reports/
+plans/
+
+.DS_Store
+Thumbs.db
